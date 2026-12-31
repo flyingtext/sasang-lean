@@ -13,6 +13,8 @@
 
 병증론이 체질마다 적은 병증과 처방의 짝 84개를 가설로 뽑아, 각각에 1\~4편의 어떤 논리가 붙는지를 해설과 기호논리 식으로 적은 문서가 **[docs/Donguisusebowon_cheobang.pdf](docs/Donguisusebowon_cheobang.pdf)** 에 있다.
 
+동의수세보원 1\~4편의 조문 97개에 하나씩 붙인 해석과 이 저장소의 선언 전부를 한 권으로 묶은 문서가 **[docs/Sasang_lean_commentary.pdf](docs/Sasang_lean_commentary.pdf)** 에 있다. 조문마다 원문, 말로 푼 해석, 기호논리(그 조문을 옮긴 Lean 선언의 형식 진술)를 나란히 놓았다.
+
 ## 목차
 
 1. [빌드](#빌드)
