@@ -69,9 +69,11 @@ def «施» : «變» → «事心身物» → «事心身物»
 
 instance : SMul «變» «事心身物» := ⟨«施»⟩
 
+/-- 잇달아 한 것의 작용은 차례로 작용한 것과 같다. -/
 theorem «合施» (g h : «變») (x : «事心身物») : (g * h) • x = g • (h • x) := by
   cases g <;> cases h <;> cases x <;> rfl
 
+/-- 같은 자리바꿈을 두 번 하면 제자리이다. -/
 theorem «再施» (g : «變») (x : «事心身物») : g • (g • x) = x := by
   cases g <;> cases x <;> rfl
 
