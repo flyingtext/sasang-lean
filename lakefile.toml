@@ -1,5 +1,11 @@
-name = "Donguisusebowon"
-defaultTargets = ["Donguisusebowon"]
+name = "sasang"
+defaultTargets = ["Donguisusebowon", "Gyeokchigo", "Sasang"]
 
 [[lean_lib]]
 name = "Donguisusebowon"
+
+[[lean_lib]]
+name = "Gyeokchigo"
+
+[[lean_lib]]
+name = "Sasang"
